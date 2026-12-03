@@ -1,0 +1,7 @@
+# Owner (user or organization) and repositories allowed to use WIF.
+# Only these repositories can authenticate to GCP via OIDC.
+github_owner: owner
+
+repositories:
+  - owner/repository
+  # - owner/another-repository

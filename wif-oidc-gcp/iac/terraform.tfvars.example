@@ -1,0 +1,8 @@
+project_id = "my-gcp-project"
+region     = "us-central1"
+
+# The owner and the repos are configured in this YAML (see repositories.yaml).
+repositories_file = "repositories.yaml"
+
+# The roles granted to the service account are defined in locals.tf (project_roles).
+# Adjust them to the minimum necessary for your pipeline.
